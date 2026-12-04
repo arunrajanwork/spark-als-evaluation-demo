@@ -4,6 +4,8 @@ A recommender reports 0.21 RMSE. How many ratings did it actually predict? This 
 
 The [original 2017 Stony Brook notebook](https://github.com/arunrajansharma/NetflixPrize_Spark) trained RDD-based Spark ALS and evaluated predictions by joining them to the probe ratings. This Python port uses Spark's DataFrame ALS. It reports error and prediction coverage together, with a training-mean baseline on the same scored rows.
 
+Read [A Better RMSE Needs the Same Test Set](https://www.learnwitharunrajan.com/blog/a-better-rmse-needs-the-same-test-set) for the illustrated walkthrough.
+
 ## Requirements
 
 - Java 17, with `JAVA_HOME` pointing to that installation
